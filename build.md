@@ -10,4 +10,12 @@
 >>> jl = julia.Julia(jl_runtime_path="/Applications/Julia-0.5.2.app/Contents/Resources/julia/bin/julia")
 >>> jl.eval('1+2')
 3
+
+>>> bpy.context.object.location.x += 10
+>>> jl.eval('using PyCall')
+>>> jl.eval('@pyimport bpy')
+>>> jl.eval('py"bpy.context.object.location.x"')
+10.0
+
+>>> 
 ```
