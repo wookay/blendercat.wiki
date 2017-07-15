@@ -1,6 +1,8 @@
 * bpy.so
    ```
-   blender-build/build_darwin cmake ../blender -DWITH_PYTHON_MODULE=ON -DWITH_PYTHON_INSTALL=OFF
+   build_darwin$ cmake ../blender -DWITH_PYTHON_MODULE=ON -DWITH_PYTHON_INSTALL=OFF
+
+   build_darwin$ cmake ../blender-2.78c  -DWITH_PYTHON_MODULE=ON -DWITH_PYTHON_INSTALL=OFF -DWITH_CODEC_QUICKTIME=OFF -DWITH_IMAGE_OPENEXR=OFF -DWITH_OPENIMAGEIO=OFF
    ```
 
 * pyjulia
