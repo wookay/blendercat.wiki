@@ -25,6 +25,8 @@
 https://gist.github.com/xunkai55/6331fdd3446257cf5b4a98f202727245
 ```
 
+cd $THE_FOLDER_YOU_BUILD/bin
+
 mkdir ../Resources
 mv 2.78 ../Resources/
 
