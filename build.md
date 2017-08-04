@@ -26,12 +26,9 @@ https://gist.github.com/xunkai55/6331fdd3446257cf5b4a98f202727245
 ```
 
 cd $THE_FOLDER_YOU_BUILD/bin
+cd ..
 
-mkdir ../Resources
-mv 2.78 ../Resources/
-
-# Change the version number if is out of date.
-# Try the test script. It could be good now.
+ln -s bin/blender.app/Contents/Resources
 
 python3 -c "import bpy ; bpy.ops.render.render(write_still=True)"
  
